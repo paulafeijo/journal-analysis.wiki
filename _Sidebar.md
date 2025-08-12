@@ -1,19 +1,16 @@
 # Navigation
 
 ## General
-- [[🧠 Journal Analysis Project]]
+- [Project Information](README.md)
 
-## docs
-- [[docs/Data Fetching – Error Tracking Report]]
-- [[docs/Data Fetching – Fetch Articles]]
-- [[docs/Data Fetching – Fetch Authors]]
-- [[docs/Data Fetching – Fetch Competitor Articles]]
-- [[docs/Data Fetching – Fetch Competitor Authors]]
-- [[docs/Data Fetching – Fetch References and Citations]]
-- [[docs/Data Fetching – Generate Final Database]]
-- [[docs/Data Fetching – Main Script]]
-- [[docs/Data Fetching – Top competitors]]
+## Data Fetching
+- [Main script](docs/main_script.md)
+  - [Fetch Articles](docs/fetch_articles.md)
+  - [Fetch Authors](docs/fetch_authors.md)
+  - [Fetch References and Citations](docs/references_citations.md)
+  - [Top competitors](docs/top_competitors_citations.md)
+  - [Fetch Competitor Articles](docs/fetch_competitor_articles.md)
+  - [Fetch Competitor Authors](docs/fetch_competitor_authors.md)
+  - [Generate Final Database](docs/fetch_competitor_articles.md)
+  - [Error Tracking Report](docs/error_tracking.md)
 
-## venv
-- [[venv/License]]
-- [[venv/NCSA Open Source License]]
