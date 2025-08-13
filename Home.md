@@ -2,7 +2,7 @@
 
 Welcome! This wiki documents the **Journal Analysis** project: what it does, how the data‑fetching pipeline works, and how to run or extend it.
 
-For a detailed overview of the project, check [Main script](docs/README)
+For a detailed overview of the project, check [Project information](README)
 
 ## What this project does so far
 - For a base ISSN (input from user), it collects articles, authors, citation and competitors data.
