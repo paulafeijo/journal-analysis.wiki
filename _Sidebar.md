@@ -8,7 +8,7 @@
 - [Main script](main_script)
   - [Fetch Articles](fetch_articles)
   - [Fetch Authors](fetch_authors)
-  - [Fetch References and Citations](eferences_citations)
+  - [Fetch References and Citations](references_citations)
   - [Top competitors](top_competitors_citations)
   - [Fetch Competitor Articles](fetch_competitor_articles)
   - [Fetch Competitor Authors](fetch_competitor_authors)
