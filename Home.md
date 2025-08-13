@@ -20,13 +20,13 @@ These pages document each step of the data‑fetching pipeline. Work through the
 ### Data Fetching
 
 - [Main script](main_script)
-  1. [Fetch Articles](etch_articles)
+  1. [Fetch Articles](fetch_articles)
   2. [Fetch Authors](fetch_authors)
-  3. [Fetch References and Citations](eferences_citations)
+  3. [Fetch References and Citations](references_citations)
   4. [Top competitors](top_competitors_citations)
   5. [Fetch Competitor Articles](fetch_competitor_articles)
   6. [Fetch Competitor Authors](fetch_competitor_authors)
-  7. [Generate Final Database](fetch_competitor_articles)
+  7. [Generate Final Database](generating_final_db)
   8. [Error Tracking Report](error_tracking)
 
 ## Data Analysis
