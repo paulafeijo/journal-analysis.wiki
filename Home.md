@@ -2,6 +2,7 @@
 
 Welcome! This wiki documents the **Journal Analysis** project: what it does, how the data‑fetching pipeline works, and how to run or extend it.
 
+For a detailed overview of the project, check [Main script](docs/README)
 
 ## What this project does so far
 - For a base ISSN (input from user), it collects articles, authors, citation and competitors data.
@@ -17,17 +18,17 @@ These pages document each step of the data‑fetching pipeline. Work through the
 
 ### Data Fetching
 
-- [Main script](docs/main_script.md)
-  1. [Fetch Articles](docs/fetch_articles.md)
-  2. [Fetch Authors](docs/fetch_authors.md)
-  3. [Fetch References and Citations](docs/references_citations.md)
-  4. [Top competitors](docs/top_competitors_citations.md)
-  5. [Fetch Competitor Articles](docs/fetch_competitor_articles.md)
-  6. [Fetch Competitor Authors](docs/fetch_competitor_authors.md)
-  7. [Generate Final Database](docs/fetch_competitor_articles.md)
-  7. [Error Tracking Report](docs/error_tracking.md)
+- [Main script](docs/data_fetching/main_script)
+  1. [Fetch Articles](docs/data_fetching/fetch_articles)
+  2. [Fetch Authors](docs/data_fetching/fetch_authors)
+  3. [Fetch References and Citations](docs/data_fetching/references_citations)
+  4. [Top competitors](docs/data_fetching/top_competitors_citations)
+  5. [Fetch Competitor Articles](docs/data_fetching/fetch_competitor_articles)
+  6. [Fetch Competitor Authors](docs/data_fetching/fetch_competitor_authors)
+  7. [Generate Final Database](docs/data_fetching/fetch_competitor_articles)
+  7. [Error Tracking Report](docs/data_fetching/error_tracking)
 
 ## Data Analysis
 
-
+- [Clustering script](docs/data_analysis/clustering)
 
