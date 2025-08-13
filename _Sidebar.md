@@ -6,7 +6,7 @@
 ## Data Fetching
 
 - [Main script](main_script)
-  - [Fetch Articles](etch_articles)
+  - [Fetch Articles](fetch_articles)
   - [Fetch Authors](fetch_authors)
   - [Fetch References and Citations](eferences_citations)
   - [Top competitors](top_competitors_citations)
