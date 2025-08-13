@@ -1,7 +1,7 @@
 # Navigation
 
 ## General
-- [Project Information](README)
+- [[Project Information]]
 
 ## Data Fetching
 
