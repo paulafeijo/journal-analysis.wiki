@@ -12,7 +12,7 @@
   - [Top competitors](top_competitors_citations)
   - [Fetch Competitor Articles](fetch_competitor_articles)
   - [Fetch Competitor Authors](fetch_competitor_authors)
-  - [Generate Final Database](generating_final-db)
+  - [Generate Final Database](generating_final_db)
   - [Error Tracking Report](error_tracking)
 
 ## Data Analysis
