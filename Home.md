@@ -9,8 +9,9 @@ For a detailed overview of the project, check [Project information](README)
 - Builds a clean, final database for analysis.
 - Tracks issues with an error report
 - Runs a clustering analysis to identify institutional and regional trends.
+- Publishes the results in a Tableau Public dashboard.
 
-## Next steps to be impletemented
+## Next steps to be implemented
 - Institutional lead generating model.
 
 ## Pipeline (in order)
